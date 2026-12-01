@@ -84,19 +84,17 @@ run_search(args, root, myProblem);
 
 **Step 3: Compile and execute.**
 
-The provided `makefile` includes a generic compilation rule for all `main_*.chpl` files. Simply ensure that your implementation follows this naming convention (e.g., `main_myproblem.chpl`), then compile using:
+The provided `makefile` includes a generic compilation rule for all `main_*.chpl` files. Simply ensure that your implementation follows this naming convention (e.g., `main_<myproblem>.chpl`), then compile using:
 
 ```bash
-make main_myproblem.out
+make main_<myproblem>.out
 ```
 
 Once compiled, execute your problem using any of the supported options:
 
 ```bash
-./main_myproblem.out {...}
+./main_<myproblem>.out {...}
 ```
-
-Additional problem-specific configuration options can be passed through the command line.
 
 ### Related publications
 
